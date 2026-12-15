@@ -38,13 +38,6 @@ function ObietnicePageHeader() {
           >
             udmg.pl
           </Link>
-          <Link
-            href="https://github.com/jmalinkiewicz/dmg-obietnice"
-            target="_blank"
-            className="transition-colors hover:text-foreground"
-          >
-            github
-          </Link>
         </nav>
       </div>
       <div className="flex flex-col gap-2">
